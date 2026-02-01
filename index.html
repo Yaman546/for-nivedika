@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Nivedika ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: #ffe6ec;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      width: 90%;
+      max-width: 360px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    img {
+      width: 100%;
+      border-radius: 15px;
+    }
+    h2 {
+      color: #e6005c;
+      margin-top: 15px;
+    }
+    p {
+      color: #333;
+      font-size: 16px;
+    }
+    .buttons {
+      margin-top: 20px;
+      position: relative;
+      height: 50px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      position: absolute;
+    }
+    #yes {
+      background: #ff4d88;
+      color: white;
+      left: 50%;
+      transform: translateX(-110%);
+    }
+    #no {
+      background: #ccc;
+      right: 50%;
+      transform: translateX(110%);
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" alt="love gif">
+  
+  <h2>Hey Nivedika ❤️</h2>
+  <p>I don’t need a reason to choose you…<br>I just do 🫶</p>
+
+  <h2>Will you be my Valentine? 💝</h2>
+
+  <div class="buttons">
+    <button id="yes" onclick="yesClick()">Yes</button>
+    <button id="no" onmouseover="moveNo()">No</button>
+  </div>
+</div>
+
+<script>
+  function moveNo() {
+    document.getElementById("no").style.display = "none";
+  }
+  function yesClick() {
+    document.body.innerHTML = `
+      <div style="height:100vh;display:flex;justify-content:center;align-items:center;background:#ffe6ec;font-family:Arial;text-align:center;">
+        <h1 style="color:#e6005c;">Yayyy! 😍💖<br>You just made me the happiest person ❤️</h1>
+      </div>`;
+  }
+</script>
+
+</body>
+</html>
